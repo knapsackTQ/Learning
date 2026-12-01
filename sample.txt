@@ -1,0 +1,2 @@
+Hello, this is Day 6 Java File Handling!
+Writing and reading text files is simple.

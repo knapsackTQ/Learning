@@ -1,0 +1,7 @@
+com\college\util\DBUtil.class
+com\college\controller\StudentListServlet.class
+com\college\dao\StudentDAO.class
+com\college\model\Student.class
+com\college\controller\StudentFormServlet.class
+com\college\controller\StudentUpdateServlet.class
+com\college\controller\StudentDeleteServlet.class

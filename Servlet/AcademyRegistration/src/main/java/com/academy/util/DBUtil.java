@@ -7,7 +7,7 @@ import java.sql.SQLException;
 public class DBUtil {
     private static final String URL = "jdbc:mysql://localhost:3306/academy_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC";
     private static final String USER = "root";
-    private static final String PASSWORD = "Tanishq@123";
+    private static final String PASSWORD = "YOUR_MYSQL_PASSWORD";
 
     public static Connection getConnection() throws SQLException {
         try {

@@ -113,34 +113,34 @@ public class AcademyManagement {
 
             // Creating two students
             Student s1 = new Student(
-                "Rahul",
-                "rahul@gmail.com",
-                "9876543210",
+                "Student One",
+                "student.one@example.com",
+                "0000000000",
                 "S101",
                 "Java"
             );
 
             Student s2 = new Student(
-                "Amit",
-                "amit@gmail.com",
-                "9876543211",
+                "Student Two",
+                "student.two@example.com",
+                "0000000000",
                 "S102",
                 "Python"
             );
 
             // Creating two trainers
             Trainer t1 = new Trainer(
-                "Raj",
-                "raj@gmail.com",
-                "9876543212",
+                "Trainer One",
+                "trainer.one@example.com",
+                "0000000000",
                 "T101",
                 "Java Development"
             );
 
             Trainer t2 = new Trainer(
-                "Priya",
-                "priya@gmail.com",
-                "9876543213",
+                "Trainer Two",
+                "trainer.two@example.com",
+                "0000000000",
                 "T102",
                 "Database Management"
             );

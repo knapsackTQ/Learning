@@ -12,7 +12,7 @@ public class Main {
     // 1. Database Configuration
     private static final String DB_URL = "jdbc:mysql://localhost:3306/vehicle_db";
     private static final String DB_USERNAME = "root";
-    private static final String DB_PASSWORD = "Tanishq@123";
+    private static final String DB_PASSWORD = "YOUR_MYSQL_PASSWORD";
 
     // 2. Database Connection Method
     public static Connection getConnection() throws SQLException {
